@@ -1,0 +1,47 @@
+name: maritime_nav_poc
+description: "A maritime navigation POC with offline maps and GRIB visualization"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Map & Location
+  flutter_map: ^7.0.0
+  latlong2: ^0.9.0
+  geolocator: ^13.0.0
+  permission_handler: ^11.0.0
+
+  # Database & Storage
+  drift: ^2.16.0
+  sqlite3_flutter_libs: ^0.5.0
+  path_provider: ^2.1.0
+  path: ^1.9.0
+
+  # Network
+  http: ^1.2.0
+
+  # State Management
+  flutter_riverpod: ^2.5.0
+  riverpod_annotation: ^2.3.0
+
+  # File Handling
+  file_picker: ^8.0.0
+
+  # UI
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  build_runner: ^2.4.0
+  drift_dev: ^2.16.0
+  riverpod_generator: ^2.3.0
+
+flutter:
+  uses-material-design: true
